@@ -1,0 +1,28 @@
+httpAuth:
+  handler: src/http-auth/index.httpAuth
+  description: HTTP handler — register, login, refresh, logout y recuperación de contraseña contra Cognito
+  events:
+    - httpApi:
+        path: /auth/register
+        method: post
+    - httpApi:
+        path: /auth/confirm-registration
+        method: post
+    - httpApi:
+        path: /auth/resend-code
+        method: post
+    - httpApi:
+        path: /auth/login
+        method: post
+    - httpApi:
+        path: /auth/refresh-token
+        method: post
+    - httpApi:
+        path: /auth/logout
+        method: post
+    - httpApi:
+        path: /auth/forgot-password
+        method: post
+    - httpApi:
+        path: /auth/reset-password
+        method: post

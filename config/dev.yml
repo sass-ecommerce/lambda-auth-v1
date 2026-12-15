@@ -1,0 +1,6 @@
+STAGE: dev
+REGION: us-east-1
+# Valores de /dev/ctv/cognito/user-pool-id y /dev/ctv/cognito/app-client-id en SSM.
+# Exportarlos en el shell antes de `npm run dev`.
+COGNITO_USER_POOL_ID: ${env:COGNITO_USER_POOL_ID}
+COGNITO_CLIENT_ID: ${env:COGNITO_CLIENT_ID}
